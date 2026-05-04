@@ -1,0 +1,231 @@
+{
+  "heading": "G9_Fractions, Decimals, and Percentages",
+  "topics": [
+    {
+      "heading": "Fractions, Decimals, and Percentages",
+      "questions": [
+   
+  {
+    "questionNo": 1,
+    "question": [
+      "If a large square grid has 100 small boxes, and 34 of them are shaded blue, how do we write this?"
+    ],
+    "options": ["0.034", "34%", "3.4%", "340%"],
+    "answer": 1
+  },
+  {
+    "questionNo": 2,
+    "question": [
+      "Convert the fraction ",
+      {"fraction": {"numerator": "1", "denominator": "5"}},
+      " into a percentage."
+    ],
+    "options": ["0.2%", "20%", "25%", "0.25%"],
+    "answer": 1
+  },
+{
+  "questionNo": 3,
+  "question": [
+    "Convert ",
+    {"fraction": {"whole": "13", "numerator": "1", "denominator": "3"}},
+    "% into a simple fraction.<br>",
+    "(Fill in the blanks)<br><br>",
+
+    "Step 1: Turn the mixed number into an improper fraction: ",
+    {"fraction": {"numerator": "______", "denominator": "______"}},
+    "<br>",
+
+    "Step 2: Replace the '%' symbol with '÷ 100': <br>",
+    {"fraction": {"numerator": "______", "denominator": "______"}},
+    " ÷ ______<br>",
+
+    "Step 3: Solve the division to get the final fraction:<br>",
+    {"fraction": {"numerator": "______", "denominator": "______"}},
+    " x ",
+    {"fraction": {"numerator": "1", "denominator": "______"}},
+      " = ",
+      {"fraction": {"numerator": "______", "denominator": "300"}},
+      "=",
+      {"fraction": {"numerator": "2", "denominator": "______"}}
+
+
+  ],
+  "input": ["", "", "", "", "", "", "", "", "", "", ""],
+  "answer": ["40", "3", "40", "3", "100", "40", "3", "100", "40", "15"]
+},
+  {
+    "questionNo": 4,
+    "question": [
+      "Which decimal is equivalent to 17%?"
+    ],
+    "options": ["0.17", "17.0", "0.017", "0.0017"],
+    "answer": 0
+  },
+{
+  "questionNo": 5,
+  "question": [
+    "(Fill in the blanks)<br>",
+    "Complete the missing values in this row.<br><br>",
+    "<b>Percentage:</b> 33.3%<br><br>",
+    "<b>Fraction:</b> ",
+    {"fraction": {"numerator": "______", "denominator": "______"}},
+    "<br><br>",
+    "<b>Decimal:</b> ______"
+  ],
+  "input": ["", "", ""],
+  "answer": ["333", "1000", "0.333"]
+},
+  {
+    "questionNo": 6,
+    "question": [
+      "Convert 12.5 into a percentage."
+    ],
+    "options": ["1150%", "12.50%", "1250%", "0.1250%"],
+    "answer": 2
+  },
+  {
+    "questionNo": 7,
+    "question": [
+      "Which of the following equals 3.06?"
+    ],
+    "options": ["360%", "306%", "0.36%", "3.6%"],
+    "answer": 1
+  },
+  {
+    "questionNo": 8,
+    "question": [
+      "What is 30% of 60?"
+    ],
+    "options": ["13", "18", "15", "5"],
+    "answer": 1
+  },
+  {
+    "questionNo": 9,
+    "question": [
+      "What is 7",
+      {"fraction": {"numerator": "2", "denominator": "5"}},
+      "% of 90?"
+    ],
+    "options": ["6.66", "66.6", "66", "6"],
+    "answer": 0
+  },
+  {
+    "questionNo": 10,
+    "question": [
+      "15 is 30% of what number?"
+    ],
+    "options": ["4.8", "50", "48", "30"],
+    "answer": 1
+  },
+ {
+  "questionNo": 11,
+  "question": [
+    "If 200% of a number is 50, what is the number?<br>",
+    "(Fill in the blanks) (put values as decimal for fractions)<br>",
+
+    "Step 1: Write the equation using n for the number: ______% n = ______<br>",
+
+    "Step 2: Convert 200% to a decimal: ______<br>",
+
+    "Step 3: Solve for n: n = ",
+    {"fraction": {"numerator": "50", "denominator": "______"}},
+    " = ______"
+  ],
+  "input": ["", "", "", "", ""],
+  "answer": ["200", "50", "2", "2", "25"]
+},
+{
+  "questionNo": 12,
+  "question": [
+    "(Fill in the Blank)<br><br>",
+    "Complete the steps to find what percent 15 is of 25.<br>",
+
+    "Step 1: Write it as a fraction (part/whole): ",
+    {"fraction": {"numerator": "______", "denominator": "______"}},
+    "<br>",
+
+    "Step 2: Simplify the fraction: ",
+    {"fraction": {"numerator": "______", "denominator": "______"}},
+    "<br>",
+
+    "Step 3: Convert to percent: ______%"
+  ],
+  "input": ["", "", "", "", ""],
+  "answer": ["15", "25", "3", "5", "60"]
+},
+  {
+    "questionNo": 13,
+    "question": [
+      "A phone battery is fully charged (100%). After playing games for an hour, the battery level is now 0.66 of what it was. What percent of the battery is left?"
+    ],
+    "options": ["6.6%", "66%", "65%", "0.65%"],
+    "answer": 1
+  },
+  {
+    "questionNo": 14,
+    "question": [
+      "A football match was scheduled for 1.5 hours but was stopped for 20 minutes due to rain. What percentage of the scheduled time was lost?"
+    ],
+    "options": ["22%", "22.22%", "25%", "20%"],
+    "answer": 1
+  },
+  {
+    "questionNo": 15,
+    "question": [
+      "In a class of 60 students, 50% of the students passed the test. How many students passed?"
+    ],
+    "options": ["10", "30", "40", "70"],
+    "answer": 1
+  },
+  {
+    "questionNo": 16,
+    "question": [
+      "If 20% of x = 60% of y, which statement is true?"
+    ],
+    "options": [
+      "x is equal to y",
+      "x is smaller than y",
+      "x is 3 times larger than y",
+      "y is 3 times larger than x"
+    ],
+    "answer": 2
+  },
+  {
+    "questionNo": 17,
+    "question": [
+      "For what value of P is 'P% of a' equal to '2.5a'?"
+    ],
+    "options": ["1", "100", "250", "200"],
+    "answer": 2
+  },
+  {
+    "questionNo": 18,
+    "question": [
+      "There are 400 jellybeans in a jar.<br>",
+      "A) How many are Red? ______<br>",
+      "B) How many are Blue? ______<br>",
+      "C) How many are Green? ______"
+    ],
+    "input": ["", "", ""],
+    "answer": ["160", "80", "160"]
+  },
+  {
+  "questionNo": 19,
+  "question": [
+    "Which of the following expressions does not represent the number 5?"
+  ],
+  "options": [
+    "500%",
+    "50% of 10",
+    "0.05 × 100",
+    {"fraction": {"numerator": "6", "denominator": "500%"}}
+  ],
+  "answer": 3
+}
+
+]
+
+
+    }
+  ]
+}
